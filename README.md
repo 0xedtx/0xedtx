@@ -16,11 +16,11 @@ AI is part of my workflow as a tool for **development and ideation**. I use it t
 
 ### Backend
 
-![Backend technologies](https://skills.syvixor.com/api/icons?i=nodejs,typescript,fastify,postgresql,prisma,nestjs,jest,redis&perline=8&radius=25)
+![Backend technologies](https://skills.syvixor.com/api/icons?i=nodejs,typescript,rust,postgresql,prisma,nestjs,jest,redis&perline=8&radius=25)
 
 ### Data Analytics
 
-![Data technologies](https://skills.syvixor.com/api/icons?i=python,fastapi,pandas,plotly,huggingface,pytorch,uvicorn&perline=12&radius=25)
+![Data technologies](https://skills.syvixor.com/api/icons?i=python,fastapi,pytorch,uvicorn,pandas,plotly,huggingface,rust&perline=12&radius=25)
 
 ### Tools
 
